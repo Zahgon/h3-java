@@ -17,40 +17,44 @@ package com.uber.h3core.util;
 
 import java.util.Objects;
 
-/** Immutable two-dimensional spherical coordinates, in degrees. */
+/**
+ * Immutable two-dimensional spherical coordinates, in degrees.
+ */
 public class LatLng {
-  /** Latitude (north-south) coordinate in degrees */
-  public final double lat;
 
-  /** Longitude (east-west) coordinate in degrees */
-  public final double lng;
+    /**
+     * Latitude (north-south) coordinate in degrees
+     */
+    public final double lat;
 
-  /**
-   * Construct with latitude and longitude
-   *
-   * @param lat Latitude coordinate
-   * @param lng Longitude coordinate
-   */
-  public LatLng(double lat, double lng) {
-    this.lat = lat;
-    this.lng = lng;
-  }
+    /**
+     * Longitude (east-west) coordinate in degrees
+     */
+    public final double lng;
 
-  @Override
-  public boolean equals(Object o) {
-    if (this == o) return true;
-    if (o == null || getClass() != o.getClass()) return false;
-    LatLng coord = (LatLng) o;
-    return Double.compare(coord.lat, lat) == 0 && Double.compare(coord.lng, lng) == 0;
-  }
+    /**
+     * Construct with latitude and longitude
+     *
+     * @param lat Latitude coordinate
+     * @param lng Longitude coordinate
+     */
+    public LatLng(double lat, double lng) {
+        this.lat = lat;
+        this.lng = lng;
+    }
 
-  @Override
-  public int hashCode() {
-    return Objects.hash(lat, lng);
-  }
+    @Override
+    public boolean equals(Object o) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 
-  @Override
-  public String toString() {
-    return String.format("LatLng{lat=%f, lng=%f}", lat, lng);
-  }
+    @Override
+    public int hashCode() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
+
+    @Override
+    public String toString() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 }

@@ -15,24 +15,35 @@
  */
 package com.uber.h3core;
 
-/** Flags for polygonToCellsExperimental */
+/**
+ * Flags for polygonToCellsExperimental
+ */
 public enum PolygonToCellsFlags {
-  /** Cell center is contained in the shape */
-  containment_center(0),
-  /** Cell is fully contained in the shape */
-  containment_full(1),
-  /** Cell overlaps the shape at any point */
-  containment_overlapping(2),
-  /** Cell bounding box overlaps shape */
-  containment_overlapping_bbox(3);
 
-  private final int value;
+    /**
+     * Cell center is contained in the shape
+     */
+    containment_center(0),
+    /**
+     * Cell is fully contained in the shape
+     */
+    containment_full(1),
+    /**
+     * Cell overlaps the shape at any point
+     */
+    containment_overlapping(2),
+    /**
+     * Cell bounding box overlaps shape
+     */
+    containment_overlapping_bbox(3);
 
-  PolygonToCellsFlags(int value) {
-    this.value = value;
-  }
+    private final int value;
 
-  public int toInt() {
-    return this.value;
-  }
+    PolygonToCellsFlags(int value) {
+        this.value = value;
+    }
+
+    public int toInt() {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 }
